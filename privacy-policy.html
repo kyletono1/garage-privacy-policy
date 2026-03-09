@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            gap: 8px;
+            background: #f0f0f0;
+            padding: 4px;
+            border-radius: 8px;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            color: #666;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: #fff;
+            color: #1a1a1a;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .lang-btn:hover:not(.active) {
+            color: #333;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        section {
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background: #007AFF;
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+
+        ul {
+            margin: 12px 0;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .highlight {
+            background: #f0f7ff;
+            border-left: 3px solid #007AFF;
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+
+        .highlight p {
+            margin: 0;
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #888;
+        }
+
+        .contact-link {
+            color: #007AFF;
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 16px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Garage</div>
+            <div class="subtitle">Figure Collection Manager</div>
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('en')" id="btn-en">English</button>
+                <button class="lang-btn" onclick="switchLang('zh')" id="btn-zh">中文</button>
+            </div>
+        </header>
+
+        <!-- English Content -->
+        <div id="content-en">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: March 2026</p>
+
+            <section>
+                <h2>Introduction</h2>
+                <p>Welcome to Garage ("we", "our", or "the App"). We are committed to protecting your privacy and ensuring you have a positive experience using our figure collection management application.</p>
+                <p>This Privacy Policy explains how we collect, use, and safeguard your information when you use Garage.</p>
+            </section>
+
+            <section>
+                <h2>Information We Collect</h2>
+                <p>Garage is designed with privacy in mind. We collect and process the following types of information:</p>
+                <ul>
+                    <li><strong>Collection Data:</strong> Information about your figure collection that you voluntarily enter, including names, series, prices, and purchase dates.</li>
+                    <li><strong>Photos:</strong> Images you take or select from your photo library to document your figures.</li>
+                    <li><strong>3D Models:</strong> If you use our 3D model generation feature, images are processed to create 3D models.</li>
+                </ul>
+                <div class="highlight">
+                    <p>We do not collect personal identification information such as your name, email address, or phone number unless you contact us directly.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Data Storage</h2>
+                <p>Your data is stored in the following ways:</p>
+                <ul>
+                    <li><strong>Local Storage:</strong> All collection data is stored locally on your device using Apple's SwiftData framework.</li>
+                    <li><strong>iCloud Sync:</strong> If enabled, your data is synced across your devices using your personal iCloud account. This data is protected by Apple's security measures.</li>
+                </ul>
+                <p>We do not maintain servers that store your collection data. Your data remains under your control.</p>
+            </section>
+
+            <section>
+                <h2>Third-Party Services</h2>
+                <p>Garage integrates with the following third-party services:</p>
+                <ul>
+                    <li><strong>Apple iCloud:</strong> For data synchronization across your devices (optional).</li>
+                    <li><strong>Tripo AI:</strong> For 3D model generation. When you use this feature, selected images are sent to Tripo's servers for processing. Please refer to <a href="https://www.tripo3d.ai/privacy" class="contact-link" target="_blank">Tripo's Privacy Policy</a> for details.</li>
+                    <li><strong>RevenueCat:</strong> For subscription management. RevenueCat processes payment-related information through Apple's App Store.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Data Security</h2>
+                <p>We implement appropriate security measures to protect your information:</p>
+                <ul>
+                    <li>All data stored locally is protected by your device's built-in security features.</li>
+                    <li>iCloud data is encrypted both in transit and at rest.</li>
+                    <li>We do not have access to your iCloud data or Apple ID credentials.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Your Rights</h2>
+                <p>You have full control over your data:</p>
+                <ul>
+                    <li><strong>Access:</strong> All your data is accessible within the app.</li>
+                    <li><strong>Export:</strong> You can export your collection data at any time using the backup feature.</li>
+                    <li><strong>Delete:</strong> You can delete individual items or all data from within the app. Uninstalling the app removes all local data.</li>
+                    <li><strong>iCloud Data:</strong> You can manage iCloud data through your device's Settings > Apple ID > iCloud.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or our practices, please contact us at:</p>
+                <p><a href="mailto:nicoletriche6@gmail.com" class="contact-link">nicoletriche6@gmail.com</a></p>
+            </section>
+        </div>
+
+        <!-- Chinese Content -->
+        <div id="content-zh" class="hidden">
+            <h1>隐私政策</h1>
+            <p class="last-updated">最后更新：2026年3月</p>
+
+            <section>
+                <h2>简介</h2>
+                <p>欢迎使用 Garage（"我们"或"本应用"）。我们致力于保护您的隐私，并确保您在使用我们的手办收藏管理应用时拥有良好的体验。</p>
+                <p>本隐私政策说明了我们在您使用 Garage 时如何收集、使用和保护您的信息。</p>
+            </section>
+
+            <section>
+                <h2>我们收集的信息</h2>
+                <p>Garage 在设计时充分考虑了隐私保护。我们收集和处理以下类型的信息：</p>
+                <ul>
+                    <li><strong>收藏数据：</strong>您自愿输入的手办收藏信息，包括名称、系列、价格和购买日期。</li>
+                    <li><strong>照片：</strong>您拍摄或从相册选择的用于记录手办的图片。</li>
+                    <li><strong>3D 模型：</strong>如果您使用 3D 模型生成功能，图片将被处理以创建 3D 模型。</li>
+                </ul>
+                <div class="highlight">
+                    <p>除非您主动联系我们，否则我们不会收集您的姓名、电子邮件地址或电话号码等个人身份信息。</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>数据存储</h2>
+                <p>您的数据以以下方式存储：</p>
+                <ul>
+                    <li><strong>本地存储：</strong>所有收藏数据使用 Apple 的 SwiftData 框架存储在您的设备本地。</li>
+                    <li><strong>iCloud 同步：</strong>如果启用，您的数据将通过您的个人 iCloud 账户在设备间同步。这些数据受 Apple 安全措施的保护。</li>
+                </ul>
+                <p>我们不维护存储您收藏数据的服务器。您的数据始终由您自己掌控。</p>
+            </section>
+
+            <section>
+                <h2>第三方服务</h2>
+                <p>Garage 集成了以下第三方服务：</p>
+                <ul>
+                    <li><strong>Apple iCloud：</strong>用于在您的设备间同步数据（可选）。</li>
+                    <li><strong>Tripo AI：</strong>用于 3D 模型生成。当您使用此功能时，选定的图片将发送到 Tripo 的服务器进行处理。详情请参阅 <a href="https://www.tripo3d.ai/privacy" class="contact-link" target="_blank">Tripo 的隐私政策</a>。</li>
+                    <li><strong>RevenueCat：</strong>用于订阅管理。RevenueCat 通过 Apple App Store 处理支付相关信息。</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>数据安全</h2>
+                <p>我们采取适当的安全措施来保护您的信息：</p>
+                <ul>
+                    <li>本地存储的所有数据都受到设备内置安全功能的保护。</li>
+                    <li>iCloud 数据在传输和存储时均进行加密。</li>
+                    <li>我们无法访问您的 iCloud 数据或 Apple ID 凭据。</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>您的权利</h2>
+                <p>您对自己的数据拥有完全控制权：</p>
+                <ul>
+                    <li><strong>访问：</strong>您的所有数据都可以在应用内访问。</li>
+                    <li><strong>导出：</strong>您可以随时使用备份功能导出您的收藏数据。</li>
+                    <li><strong>删除：</strong>您可以在应用内删除单个项目或所有数据。卸载应用将删除所有本地数据。</li>
+                    <li><strong>iCloud 数据：</strong>您可以通过设备的"设置 > Apple ID > iCloud"管理 iCloud 数据。</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>联系我们</h2>
+                <p>如果您对本隐私政策或我们的做法有任何疑问，请通过以下方式联系我们：</p>
+                <p><a href="mailto:nicoletriche6@gmail.com" class="contact-link">nicoletriche6@gmail.com</a></p>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Garage. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            const enContent = document.getElementById('content-en');
+            const zhContent = document.getElementById('content-zh');
+            const btnEn = document.getElementById('btn-en');
+            const btnZh = document.getElementById('btn-zh');
+
+            if (lang === 'en') {
+                enContent.classList.remove('hidden');
+                zhContent.classList.add('hidden');
+                btnEn.classList.add('active');
+                btnZh.classList.remove('active');
+                document.documentElement.lang = 'en';
+            } else {
+                enContent.classList.add('hidden');
+                zhContent.classList.remove('hidden');
+                btnEn.classList.remove('active');
+                btnZh.classList.add('active');
+                document.documentElement.lang = 'zh';
+            }
+        }
+
+        // Auto-detect language preference
+        if (navigator.language.startsWith('zh')) {
+            switchLang('zh');
+        }
+    </script>
+</body>
+</html>
